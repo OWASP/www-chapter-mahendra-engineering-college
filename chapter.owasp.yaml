@@ -1,0 +1,28 @@
+leaders:
+  - name: Dr. A. Neela Madheswari
+    email: neela.madheswari@owasp.org
+    github: Neelamadheswari
+  - name: Athesh Pargau R
+    email: athesh.pargau@owasp.org
+    github: athesh-pargau7
+  - name: Deepak Ravi
+    email: deepak.ravi@owasp.org
+    github: Deepak-R-16
+  - name: Srinivasan Venkatesh
+    email: srinivasan.venkatesh@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Asia
+  latitude: 31.5225078
+  longitude: 74.9822688
+name: OWASP Mahendra Engineering College Student Chapter
+repositories:
+  - name: www-chapter-mahendra-engineering-college
+    url: https://github.com/OWASP/www-chapter-mahendra-engineering-college
+    description: OWASP Foundation Web Repository
+tags:
+  - custom-tag-1
+  - custom-tag-2
+  - custom-tag-3
+website: https://owasp.org/www-chapter-mahendra-engineering-college
