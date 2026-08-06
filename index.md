@@ -58,8 +58,9 @@ If you are looking forward to speak in our upcoming events, kindly mail us
 * Cyber Security Awareness Month Celebration was conducted during 8.10.2025 by conducting two major activities given below. Nearly 220 I and II Year Cyber Security Students participated. It is conducted offline at Thiruvalluvar Seminar Hall from 10 am to 4.30 pm at Mahendra Engineering College premises.
   * Seminar titled "Startup and Entrepreneurial Step ups" by our OWASP Student members A.Aloysius Rosario belongs to Final Year Cyber Security Department, B.Shek Mohammed Akram belongs to Third Year Cyber Security Department
   * CTF Event titled "Cipher Arena: CTF based on OSINT and Cryptography" by our OWASP Student members K.Sriharish, P.Dinesh kumar belongs to Final Year Cyber Security Department, V.Sarankumar, K.Sivaprasath, and M.Sethupathi belongs to Third Year Cyber Security Department.
-* Workshop on Web Application Penetration Testing using Burp Suite was organized in association with OWASP Student Chapter during 6.2.2026 by the Department of Cyber Security at Bharathiyar Seminar Hall. Sethupathi and Manikandan who are the OWASP student members are the Speakers  of the day. Nearly 175 students from II year and III year Cyber Security students were participated.  
-Next Meeting/Event <!-- You should keep this section as it will populate your meetup events -->
+* Workshop on Web Application Penetration Testing using Burp Suite was organized in association with OWASP Student Chapter during 6.2.2026 by the Department of Cyber Security at Bharathiyar Seminar Hall. Sethupathi and Manikandan who are the OWASP student members are the Speakers  of the day. Nearly 175 students from II year and III year Cyber Security students were participated.
+* Seminar on Skills required for IT and non-IT Companies organized in association with OWASP Student Chapter during 31.7.2026 by the Department of Cyber Security at A102 Smart Class. Former OWASP student member Ms.D.Monisha, currently working as Data Analyst, Alight, Chennai was the Speaker of the day. Nearly 250 students from II year and III year Cyber Security students were participated.
+* Next Meeting/Event <!-- You should keep this section as it will populate your meetup events -->
 ---------------------
 {% include chapter_events.html group=page.meetup-group %}
 
