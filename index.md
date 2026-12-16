@@ -10,7 +10,7 @@ region: Asia
 ---
 
 ## Welcome
-OWASP Mahendra Engineering College was founded in Febraury 2023. We provide security conferences, talks, webinars, workshops and meetups about cybersecurity to everyone. We are here to provide awareness and help everyone to exchange information, knowledge about cybersecurity. Our aim is to improve the quality of cyberspace by promoting safety, security, and accessibility for all users.
+OWASP Mahendra Engineering College was founded in February 2023. We provide security conferences, talks, webinars, workshops and meetups about cybersecurity to everyone. We are here to provide awareness and help everyone to exchange information, knowledge about cybersecurity. Our aim is to improve the quality of cyberspace by promoting safety, security, and accessibility for all users.
 
 ## Participation
 The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects, tools, documents, forums, and chapters are free and open to anyone interested in improving application security. Chapters are led by local leaders in accordance with the [Chapters Policy](/www-policy/operational/chapters). Financial contributions should only be made online using the authorized online donation button. Everyone is welcome and encouraged to participate in our events and contribute their support.
